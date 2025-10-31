@@ -1,0 +1,130 @@
+.hidden {
+  display: none;
+}
+
+/* button#clear {
+  display: none;
+} */
+
+header {
+  display: block;
+  box-sizing: border-box;
+  margin-bottom: 45px;
+  padding-top: 10px;
+  height: 75px;
+  border-bottom: 5px solid orange;
+  grid-column-start: middle;
+  background-color: slategray;
+  grid-row-start: top;
+  grid-row-end: header-end;
+}
+
+h1 {
+  font-style: italic;
+  font-weight: lighter;
+  color: white;
+}
+
+nav {
+  width: 380px;
+  margin: 0 auto;
+  position: relative;
+}
+
+button {
+  height: 50px;
+  width: 100px;
+  gap: 20px;
+}
+
+li {
+  list-style: none;
+}
+
+#title {
+  display: flex;
+  border: 4px ridge peachpuff;
+  background-color: gold;
+  border-radius: 40px 10px;
+  height: 66px;
+  position: relative;
+  width: 600px;
+  justify-content: center;
+  align-items: center;
+  color: orangered;
+  font-size: 45px;
+  font-style: italic;
+  /* font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; */
+  margin-top: 10px;
+  top: 30px;
+}
+
+body {
+  background-color: slategray;
+  display: grid;
+  grid-template-columns: [start] 1fr [middle] 1fr [middle-end] 1fr [end];
+  grid-template-rows: [top] 75px [header-end] 1fr [content-end];
+}
+
+p {
+  color: dimgray;
+}
+
+.bold {
+  color: dimgray;
+  font-weight: bold;
+  font-size: large;
+  position: relative;
+  bottom: 12px;
+}
+
+#content {
+  background-color: slategray;
+  height: 800px;
+  width: 1200px;
+  grid-column-start: middle;
+  grid-column-end: middle-end;
+  grid-row-start: header-end;
+  justify-items: center;
+}
+
+#review {
+  border: 4px ridge burlywood;
+  background-color: gold;
+  border-radius: 20%;
+  position: relative;
+  height: 100px;
+  top: 75px;
+  overflow-wrap: wrap;
+  width: 450px;
+  text-align: center;
+}
+
+#hours {
+  position: relative;
+  border: 4px ridge burlywood;
+  background-color: gold;
+  border-radius: 20%;
+  text-align: center;
+  position: relative;
+  height: 200px;
+  top: 120px;
+  width: 200px;
+}
+
+#hours-list {
+  list-style: none;
+  text-align: center;
+}
+
+
+#location {
+  border: 4px ridge burlywood;
+  background-color: gold;
+  border-radius: 20%;
+  position: relative;
+  top: 180px;
+  text-align: center;
+  width: 200px;
+  justify-self: center;
+}
