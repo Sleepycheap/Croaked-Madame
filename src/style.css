@@ -128,3 +128,61 @@ p {
   width: 200px;
   justify-self: center;
 }
+
+#menu-content {
+  display: grid;
+  grid-template-rows: [menu-start] 100px [menu-middle] 50px [mid-end] 600px [end];
+  grid-column: middle;
+}
+
+#menu-items {
+  grid-row-start: mid-end;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  row-gap: 1px;
+}
+
+.item {
+  border: 2px solid red;
+  align-content: center;
+  text-align: center;
+  overflow: wrap;
+  width: 400px;
+  height: 200px;
+  background-color: goldenrod;
+  border-radius: 30%;
+}
+
+li p {
+  color: black;
+}
+
+#menu-title {
+  grid-column-start: middle;
+  grid-column-end: middle-end;
+  text-align: center;
+}
+
+p.menu-text {
+  color: black;
+  font-weight: bold;
+  font-style: italic;
+  height: 50px;
+  font-size: 50px;
+  text-align: center;
+  text-justify: center;
+}
+
+#about-content {
+  background-color: goldenrod;
+  border-radius: 20%;
+  grid-column-start: middle;
+  grid-row-start: middle-end;
+  text-align: center;
+}
+
+#contact p {
+  color: white;
+}
+
